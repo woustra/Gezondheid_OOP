@@ -31,21 +31,21 @@
             tabControl1 = new TabControl();
             tabPage1 = new TabPage();
             tabPage2 = new TabPage();
-            Sport_label = new Label();
-            Fruit_label = new Label();
-            Naam_label = new Label();
-            Naam = new TextBox();
-            groupBox1 = new GroupBox();
+            button2 = new Button();
+            Sporten = new ComboBox();
+            Fruit = new GroupBox();
             MinderDan_1 = new RadioButton();
             radioButton2 = new RadioButton();
             radioButton3 = new RadioButton();
             radioButton5 = new RadioButton();
             radioButton4 = new RadioButton();
-            Sporten = new ComboBox();
-            button2 = new Button();
+            Naam = new TextBox();
+            Sport_label = new Label();
+            Fruit_label = new Label();
+            Naam_label = new Label();
             tabControl1.SuspendLayout();
             tabPage2.SuspendLayout();
-            groupBox1.SuspendLayout();
+            Fruit.SuspendLayout();
             SuspendLayout();
             // 
             // tabControl1
@@ -72,7 +72,7 @@
             // 
             tabPage2.Controls.Add(button2);
             tabPage2.Controls.Add(Sporten);
-            tabPage2.Controls.Add(groupBox1);
+            tabPage2.Controls.Add(Fruit);
             tabPage2.Controls.Add(Naam);
             tabPage2.Controls.Add(Sport_label);
             tabPage2.Controls.Add(Fruit_label);
@@ -85,52 +85,37 @@
             tabPage2.Text = "Deelname";
             tabPage2.UseVisualStyleBackColor = true;
             // 
-            // Sport_label
+            // button2
             // 
-            Sport_label.AutoSize = true;
-            Sport_label.Location = new Point(105, 199);
-            Sport_label.Name = "Sport_label";
-            Sport_label.Size = new Size(45, 20);
-            Sport_label.TabIndex = 2;
-            Sport_label.Text = "Sport";
+            button2.Location = new Point(305, 272);
+            button2.Name = "button2";
+            button2.Size = new Size(94, 29);
+            button2.TabIndex = 15;
+            button2.Text = "submit";
+            button2.UseVisualStyleBackColor = true;
+            button2.Click += button2_Click;
             // 
-            // Fruit_label
+            // Sporten
             // 
-            Fruit_label.AutoSize = true;
-            Fruit_label.Location = new Point(105, 142);
-            Fruit_label.Name = "Fruit_label";
-            Fruit_label.Size = new Size(38, 20);
-            Fruit_label.TabIndex = 1;
-            Fruit_label.Text = "Fruit";
+            Sporten.FormattingEnabled = true;
+            Sporten.Items.AddRange(new object[] { "1 keer", "2 keer ", "3 keer ", "4 keer", "5 keer ", "6 keer ", "7 keer" });
+            Sporten.Location = new Point(230, 191);
+            Sporten.Name = "Sporten";
+            Sporten.Size = new Size(256, 28);
+            Sporten.TabIndex = 14;
             // 
-            // Naam_label
+            // Fruit
             // 
-            Naam_label.AutoSize = true;
-            Naam_label.Location = new Point(105, 86);
-            Naam_label.Name = "Naam_label";
-            Naam_label.Size = new Size(49, 20);
-            Naam_label.TabIndex = 0;
-            Naam_label.Text = "Naam";
-            // 
-            // Naam
-            // 
-            Naam.Location = new Point(230, 79);
-            Naam.Name = "Naam";
-            Naam.Size = new Size(256, 27);
-            Naam.TabIndex = 5;
-            // 
-            // groupBox1
-            // 
-            groupBox1.Controls.Add(MinderDan_1);
-            groupBox1.Controls.Add(radioButton2);
-            groupBox1.Controls.Add(radioButton3);
-            groupBox1.Controls.Add(radioButton5);
-            groupBox1.Controls.Add(radioButton4);
-            groupBox1.Location = new Point(230, 118);
-            groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(256, 44);
-            groupBox1.TabIndex = 13;
-            groupBox1.TabStop = false;
+            Fruit.Controls.Add(MinderDan_1);
+            Fruit.Controls.Add(radioButton2);
+            Fruit.Controls.Add(radioButton3);
+            Fruit.Controls.Add(radioButton5);
+            Fruit.Controls.Add(radioButton4);
+            Fruit.Location = new Point(230, 118);
+            Fruit.Name = "Fruit";
+            Fruit.Size = new Size(256, 44);
+            Fruit.TabIndex = 13;
+            Fruit.TabStop = false;
             // 
             // MinderDan_1
             // 
@@ -187,23 +172,39 @@
             radioButton4.Text = "2";
             radioButton4.UseVisualStyleBackColor = true;
             // 
-            // Sporten
+            // Naam
             // 
-            Sporten.FormattingEnabled = true;
-            Sporten.Items.AddRange(new object[] { "1 keer", "2 keer ", "3 keer ", "4 keer", "5 keer ", "6 keer ", "7 keer" });
-            Sporten.Location = new Point(230, 191);
-            Sporten.Name = "Sporten";
-            Sporten.Size = new Size(256, 28);
-            Sporten.TabIndex = 14;
+            Naam.Location = new Point(230, 79);
+            Naam.Name = "Naam";
+            Naam.Size = new Size(256, 27);
+            Naam.TabIndex = 5;
             // 
-            // button2
+            // Sport_label
             // 
-            button2.Location = new Point(305, 272);
-            button2.Name = "button2";
-            button2.Size = new Size(94, 29);
-            button2.TabIndex = 15;
-            button2.Text = "submit";
-            button2.UseVisualStyleBackColor = true;
+            Sport_label.AutoSize = true;
+            Sport_label.Location = new Point(105, 199);
+            Sport_label.Name = "Sport_label";
+            Sport_label.Size = new Size(45, 20);
+            Sport_label.TabIndex = 2;
+            Sport_label.Text = "Sport";
+            // 
+            // Fruit_label
+            // 
+            Fruit_label.AutoSize = true;
+            Fruit_label.Location = new Point(105, 142);
+            Fruit_label.Name = "Fruit_label";
+            Fruit_label.Size = new Size(38, 20);
+            Fruit_label.TabIndex = 1;
+            Fruit_label.Text = "Fruit";
+            // 
+            // Naam_label
+            // 
+            Naam_label.AutoSize = true;
+            Naam_label.Location = new Point(105, 86);
+            Naam_label.Name = "Naam_label";
+            Naam_label.Size = new Size(49, 20);
+            Naam_label.TabIndex = 0;
+            Naam_label.Text = "Naam";
             // 
             // Form1
             // 
@@ -216,8 +217,8 @@
             tabControl1.ResumeLayout(false);
             tabPage2.ResumeLayout(false);
             tabPage2.PerformLayout();
-            groupBox1.ResumeLayout(false);
-            groupBox1.PerformLayout();
+            Fruit.ResumeLayout(false);
+            Fruit.PerformLayout();
             ResumeLayout(false);
         }
 
@@ -231,7 +232,7 @@
         private Label Naam_label;
         private Button button2;
         private ComboBox Sporten;
-        private GroupBox groupBox1;
+        private GroupBox Fruit;
         private RadioButton MinderDan_1;
         private RadioButton radioButton2;
         private RadioButton radioButton3;
